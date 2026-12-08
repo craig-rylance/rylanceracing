@@ -6,40 +6,34 @@
       "events": [
         {
           "name": "Round #1",
-          "date": "April 5-6",
-          "venue": "IMI Motorsports Complex",
-          "location": "Dacono, CO"
+          "date": "TBA",
+          "venue": "TBA",
+          "location": "TBA"
         },
         {
           "name": "Round #2",
-          "date": "May 10-11",
-          "venue": "IMI Motorsports Complex",
-          "location": "Dacono, CO"
+          "date": "TBA",
+          "venue": "TBA",
+          "location": "TBA"
         },
         {
-          "name": "Round #3-4",
-          "date": "June 6-8",
-          "venue": "Grand Junction Motor Speedway",
-          "location": "Grand Junction, CO"
+          "name": "Round #3",
+          "date": "TBA",
+          "venue": "TBA",
+          "location": "TBA"
         },
         {
-          "name": "Round #5-6",
-          "date": "July 4-6",
-          "venue": "Pikes Peak International Raceway",
-          "location": "Fountain, CO"
+          "name": "Round #4",
+          "date": "TBA",
+          "venue": "TBA",
+          "location": "TBA"
         },
         {
-          "name": "Round #7",
-          "date": "August 8-10",
-          "venue": "Amarillo Kart Complex",
-          "location": "Amarillo, CO"
+          "name": "Round #5",
+          "date": "TBA",
+          "venue": "TBA",
+          "location": "TBA"
         },
-        {
-          "name": "Round #8",
-          "date": "September 5-7",
-          "venue": "SBR Motorsports Park",
-          "location": "Calhan, CO"
-        }
       ]
     },
     {
