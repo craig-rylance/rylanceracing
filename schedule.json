@@ -37,7 +37,7 @@
       ]
     },
     {
-      "name": "Porsche Colorado Springs Karting Championship",
+      "name": "CKC Karting Championship",
       "events": [
         {
           "name": "Round #1",
@@ -66,8 +66,8 @@
         {
           "name": "Round #5",
           "date": "TBA",
-          "venue": "Grand Junction Motor Speedway",
-          "location": "Grand Junction, CO"
+          "venue": "Colorado Karting Circuit",
+          "location": "Centennial, CO"
         }
       ]
     },
