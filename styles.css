@@ -287,8 +287,8 @@ p:last-child {
   background-image: url('assets/images/hero-about.webp');
 }
 
-.hero-schedule {
-  background-image: url('assets/images/schedule_banner.jpg');
+.schedule-banner {
+  background-image: url('assets/images/schedule_banner.webp');
 }
 
 /* Split Feature Sections (Overview & Why Rylance) */
